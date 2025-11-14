@@ -13,3 +13,11 @@ console.log(isPrime(1));
 console.log(isPrime(2)); 
 console.log(isPrime(7)); 
 console.log(isPrime(9));  
+
+function evenOdd(num) {
+  return num % 2 === 0;
+}
+
+// quick checks
+console.log(evenOdd(4)); // true
+console.log(evenOdd(7)); // false
